@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deckbuilder"
+version = "0.1.0"
+description = "Agent-driven, theme-consistent PowerPoint generation from a thin python-pptx wrapper."
+requires-python = ">=3.9"
+dependencies = [
+    "python-pptx>=0.6.21",
+    "matplotlib>=3.5",
+    "pillow>=9.0",
+    "numpy>=1.21",
+]
+
+[tool.setuptools]
+packages = ["deckbuilder"]

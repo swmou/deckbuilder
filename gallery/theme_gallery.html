@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>deckbuilder — theme gallery</title>
+<style>
+  :root{
+    --page:#0e0f12; --panel:#16181d; --line:#262931; --txt:#e7e8ec; --txt-mut:#9aa0ab;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--page);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.5;padding:40px 24px 80px}
+  .wrap{max-width:1180px;margin:0 auto}
+  header.intro{margin-bottom:44px;max-width:760px}
+  header.intro h1{font-size:26px;font-weight:700;letter-spacing:-0.01em;margin-bottom:10px}
+  header.intro p{color:var(--txt-mut);font-size:15px}
+  header.intro p+p{margin-top:10px}
+  .theme{margin-bottom:64px}
+  .theme-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:6px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+  .theme-head h2{font-size:21px;font-weight:700;letter-spacing:-0.01em}
+  .theme-head .key{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:var(--txt-mut);background:#1f2228;padding:3px 8px;border-radius:5px}
+  .voice{color:var(--txt-mut);font-size:14px;margin:12px 0 18px;max-width:820px}
+  .voice b{color:var(--txt);font-weight:600}
+  .swatches{display:flex;gap:8px;margin:14px 0 20px;flex-wrap:wrap}
+  .sw{display:flex;flex-direction:column;gap:5px;align-items:center;font-size:10px;color:var(--txt-mut)}
+  .sw .chip{width:46px;height:46px;border-radius:7px;border:1px solid rgba(255,255,255,.08)}
+  .sw code{font-family:ui-monospace,monospace;font-size:9.5px}
+  .faces{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  @media(max-width:880px){.faces{grid-template-columns:1fr}}
+  /* slide face = 16:9 */
+  .slide{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;border:1px solid var(--line);padding:6.5%;display:flex;flex-direction:column;justify-content:center}
+  .slide .tag{position:absolute;top:10px;right:12px;font-size:10px;letter-spacing:.04em;text-transform:uppercase;opacity:.5}
+  .slide h3{line-height:1.08;letter-spacing:-0.01em}
+  .bignum{font-weight:800;line-height:.95;letter-spacing:-0.02em}
+  .sub{margin-top:2.5%;}
+  .supp{margin-top:2.2%;font-size:11px;opacity:.72;max-width:90%}
+  /* content slide chart mock */
+  .barsrow{display:flex;align-items:flex-end;gap:10%;height:46%;margin-top:5%;padding-left:2%}
+  .bar{width:26%;border-radius:4px 4px 0 0}
+  .cap{margin-top:auto;font-size:10px;opacity:.6}
+  /* compare cards */
+  .cards{display:flex;gap:5%;height:62%;margin-top:5%}
+  .card{flex:1;border-radius:8px;padding:6% 6% 6%;position:relative;overflow:hidden}
+  .card .lab{font-weight:700;font-size:12px;margin-bottom:8%}
+  .card ul{list-style:none;font-size:10px;line-height:1.9;opacity:.85}
+  .accentbar{position:absolute;top:0;left:8%;right:8%;height:5px;border-radius:0 0 3px 3px}
+  .note{font-size:12.5px;color:var(--txt-mut);margin-top:16px;padding-left:14px;border-left:2px solid var(--line)}
+  .note b{color:var(--txt);font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="intro">
+  <h1>deckbuilder — theme gallery</h1>
+  <p>Four sibling themes on shared bones: same grid, same layout logic, same accent discipline (accent marks one thing, never floods). Only palette, type voice, and tone change.</p>
+  <p>Every face shown here is <b style="color:#e7e8ec">buildable in <code style="font-family:ui-monospace,monospace;font-size:13px">deckbuilder</code></b> — solid fills, real or fallback fonts, no gradients or effects that wouldn't survive python-pptx + LibreOffice. What you see is what Codex can ship.</p>
+</header>
+
+<!-- ============ GOOD NEIGHBOR ============ -->
+<section class="theme">
+  <div class="theme-head"><h2>Good Neighbor</h2><span class="key">theme.use("good_neighbor")</span></div>
+  <p class="voice"><b>The anchor. Default for client-, exec-, and compliance-facing decks.</b> Responsible, plainspoken, unflashy — State Farm's "like a good neighbor" ethos rendered as restraint. Navy carries the weight; brand red is a disciplined accent that lands on the one number that matters. Warmth comes from space and a soft neutral, not decoration.</p>
+  <div class="swatches">
+    <div class="sw"><div class="chip" style="background:#1B2A4A"></div><code>1B2A4A</code><span>navy</span></div>
+    <div class="sw"><div class="chip" style="background:#A8B6CE"></div><code>A8B6CE</code><span>steel</span></div>
+    <div class="sw"><div class="chip" style="background:#ED1D24"></div><code>ED1D24</code><span>SF red</span></div>
+    <div class="sw"><div class="chip" style="background:#FAFAF8"></div><code>FAFAF8</code><span>soft bg</span></div>
+    <div class="sw"><div class="chip" style="background:#1A1A1A"></div><code>1A1A1A</code><span>ink</span></div>
+  </div>
+  <div class="faces" style="font-family:'Segoe UI',Arial,sans-serif">
+    <div class="slide" style="background:#1B2A4A;color:#fff"><span class="tag">title</span>
+      <h3 style="font-size:26px;font-weight:700">HLDI Total Loss Modeling for Drivable Vehicles</h3>
+      <div class="sub" style="color:#A8B6CE;font-size:13px">A discovery model built on newly available HLDI data</div>
+    </div>
+    <div class="slide" style="background:#FAFAF8;color:#1A1A1A"><span class="tag" style="color:#888">stat</span>
+      <div class="bignum" style="font-size:64px;color:#ED1D24;text-align:center">4.4x</div>
+      <div class="sub" style="text-align:center;font-size:14px">lift over baseline at matched recall</div>
+      <div class="supp" style="text-align:center;margin-left:auto;margin-right:auto;color:#6B7280">Low prevalence (~7%) requires alternate framing than the nondrive population.</div>
+    </div>
+    <div class="slide" style="background:#FAFAF8;color:#1A1A1A"><span class="tag" style="color:#888">content</span>
+      <h3 style="font-size:18px;font-weight:700;color:#1B2A4A">Discovery model separates events from non-events</h3>
+      <div class="barsrow">
+        <div class="bar" style="height:38%;background:#1B2A4A"></div>
+        <div class="bar" style="height:62%;background:#1B2A4A"></div>
+        <div class="bar" style="height:100%;background:#ED1D24"></div>
+      </div>
+      <div class="cap">AUC 0.88 · accent marks the result that matters</div>
+    </div>
+    <div class="slide" style="background:#FAFAF8;color:#1A1A1A"><span class="tag" style="color:#888">compare</span>
+      <h3 style="font-size:16px;font-weight:700;color:#1B2A4A">Two regimes, two workflows</h3>
+      <div class="cards">
+        <div class="card" style="background:#EEF1F5"><div class="lab" style="color:#1B2A4A">Nondrive</div><ul><li>~50% prevalence</li><li>~90% precision</li><li>Expedited path</li></ul></div>
+        <div class="card" style="background:#EEF1F5"><div class="accentbar" style="background:#ED1D24"></div><div class="lab" style="color:#ED1D24">Drivable</div><ul><li>~7% prevalence</li><li>Lower precision by design</li><li>Desk assessment</li></ul></div>
+      </div>
+    </div>
+  </div>
+  <p class="note"><b>Build notes:</b> exactly today's <code>state_farm</code> theme, renamed for voice. Soft <code>FAFAF8</code> background instead of pure white is the only refinement — adds the "warm" without breaking the conservative read.</p>
+</section>
+
+<!-- ============ MERIDIAN ============ -->
+<section class="theme">
+  <div class="theme-head"><h2>Meridian</h2><span class="key">theme.use("meridian")</span></div>
+  <p class="voice"><b>Cold, technical, precise. For internal ML reviews, methodology deep-dives, the quantitatively serious room.</b> Near-monochrome graphite and cool off-white with a single electric-cobalt accent used like a laser pointer. Reads as instrumentation: rigorous, measured, no warmth except where the accent points. The "most careful analyst in the room" register.</p>
+  <div class="swatches">
+    <div class="sw"><div class="chip" style="background:#1E2329"></div><code>1E2329</code><span>graphite</span></div>
+    <div class="sw"><div class="chip" style="background:#6B7686"></div><code>6B7686</code><span>slate</span></div>
+    <div class="sw"><div class="chip" style="background:#2E6BFF"></div><code>2E6BFF</code><span>cobalt</span></div>
+    <div class="sw"><div class="chip" style="background:#F4F6F8"></div><code>F4F6F8</code><span>cool bg</span></div>
+    <div class="sw"><div class="chip" style="background:#10141A"></div><code>10141A</code><span>ink</span></div>
+  </div>
+  <div class="faces" style="font-family:'Segoe UI',Arial,sans-serif">
+    <div class="slide" style="background:#1E2329;color:#fff"><span class="tag">title</span>
+      <h3 style="font-size:25px;font-weight:600;letter-spacing:-0.02em">HLDI Total Loss Modeling for Drivable Vehicles</h3>
+      <div class="sub" style="color:#6B7686;font-size:13px;letter-spacing:.01em">Discovery model · HLDI vehicle-spec features</div>
+    </div>
+    <div class="slide" style="background:#F4F6F8;color:#10141A"><span class="tag" style="color:#9aa">stat</span>
+      <div class="bignum" style="font-size:66px;color:#2E6BFF;text-align:center;letter-spacing:-0.03em">4.4×</div>
+      <div class="sub" style="text-align:center;font-size:14px">lift over baseline at matched recall</div>
+      <div class="supp" style="text-align:center;margin-left:auto;margin-right:auto;color:#6B7686">~7% prevalence regime; framing differs from nondrive.</div>
+    </div>
+    <div class="slide" style="background:#F4F6F8;color:#10141A"><span class="tag" style="color:#9aa">content</span>
+      <h3 style="font-size:18px;font-weight:600;color:#1E2329;letter-spacing:-0.01em">Discovery model separates events from non-events</h3>
+      <div class="barsrow">
+        <div class="bar" style="height:38%;background:#6B7686"></div>
+        <div class="bar" style="height:62%;background:#6B7686"></div>
+        <div class="bar" style="height:100%;background:#2E6BFF"></div>
+      </div>
+      <div class="cap" style="font-family:ui-monospace,monospace">AUC 0.883 · n=4,600</div>
+    </div>
+    <div class="slide" style="background:#F4F6F8;color:#10141A"><span class="tag" style="color:#9aa">compare</span>
+      <h3 style="font-size:16px;font-weight:600;color:#1E2329">Two regimes, two workflows</h3>
+      <div class="cards">
+        <div class="card" style="background:#E8ECF1"><div class="lab" style="color:#1E2329">Nondrive</div><ul><li>~50% prevalence</li><li>~90% precision</li><li>Expedited path</li></ul></div>
+        <div class="card" style="background:#E8ECF1"><div class="accentbar" style="background:#2E6BFF"></div><div class="lab" style="color:#2E6BFF">Drivable</div><ul><li>~7% prevalence</li><li>Lower precision by design</li><li>Desk assessment</li></ul></div>
+      </div>
+    </div>
+  </div>
+  <p class="note"><b>Build notes:</b> monospace captions (a buildable touch — matplotlib + a mono font) reinforce the technical voice. Tighter title weight (600 not 700). Everything else is standard solid-fill territory.</p>
+</section>
+
+<!-- ============ EMBER ============ -->
+<section class="theme">
+  <div class="theme-head"><h2>Ember</h2><span class="key">theme.use("ember")</span></div>
+  <p class="voice"><b>Warm but sharp and young. For innovation pitches, vision/roadmap decks, forward-looking work where the team wants to read as fresh and not stuck.</b> A confident deep-aubergine base with a vivid tangerine accent used more liberally than the conservative themes allow. Warmth of momentum, not of tradition — bold display sizing, stronger contrast. Energy with discipline.</p>
+  <div class="swatches">
+    <div class="sw"><div class="chip" style="background:#2A1B2E"></div><code>2A1B2E</code><span>aubergine</span></div>
+    <div class="sw"><div class="chip" style="background:#C9A6B8"></div><code>C9A6B8</code><span>mauve</span></div>
+    <div class="sw"><div class="chip" style="background:#FF6A3D"></div><code>FF6A3D</code><span>tangerine</span></div>
+    <div class="sw"><div class="chip" style="background:#FCF8F6"></div><code>FCF8F6</code><span>warm bg</span></div>
+    <div class="sw"><div class="chip" style="background:#241326"></div><code>241326</code><span>ink</span></div>
+  </div>
+  <div class="faces" style="font-family:'Segoe UI',Arial,sans-serif">
+    <div class="slide" style="background:#2A1B2E;color:#fff"><span class="tag">title</span>
+      <h3 style="font-size:28px;font-weight:800;letter-spacing:-0.02em">HLDI Total Loss Modeling for Drivable Vehicles</h3>
+      <div class="sub" style="color:#C9A6B8;font-size:13px">A discovery model on new HLDI signal</div>
+    </div>
+    <div class="slide" style="background:#FCF8F6;color:#241326"><span class="tag" style="color:#b59">stat</span>
+      <div class="bignum" style="font-size:72px;color:#FF6A3D;text-align:center;letter-spacing:-0.03em">4.4x</div>
+      <div class="sub" style="text-align:center;font-size:14px;font-weight:600">lift over baseline at matched recall</div>
+      <div class="supp" style="text-align:center;margin-left:auto;margin-right:auto;color:#8a6f78">Low prevalence, big signal — different framing, same rigor.</div>
+    </div>
+    <div class="slide" style="background:#FCF8F6;color:#241326"><span class="tag" style="color:#b59">content</span>
+      <h3 style="font-size:19px;font-weight:800;color:#2A1B2E;letter-spacing:-0.01em">Discovery model separates events from non-events</h3>
+      <div class="barsrow">
+        <div class="bar" style="height:38%;background:#2A1B2E"></div>
+        <div class="bar" style="height:62%;background:#2A1B2E"></div>
+        <div class="bar" style="height:100%;background:#FF6A3D"></div>
+      </div>
+      <div class="cap" style="color:#8a6f78">AUC 0.88 · the signal is real</div>
+    </div>
+    <div class="slide" style="background:#FCF8F6;color:#241326"><span class="tag" style="color:#b59">compare</span>
+      <h3 style="font-size:16px;font-weight:800;color:#2A1B2E">Two regimes, two workflows</h3>
+      <div class="cards">
+        <div class="card" style="background:#F3E9EC"><div class="lab" style="color:#2A1B2E">Nondrive</div><ul><li>~50% prevalence</li><li>~90% precision</li><li>Expedited path</li></ul></div>
+        <div class="card" style="background:#F3E9EC"><div class="accentbar" style="background:#FF6A3D"></div><div class="lab" style="color:#FF6A3D">Drivable</div><ul><li>~7% prevalence</li><li>Lower precision by design</li><li>Desk assessment</li></ul></div>
+      </div>
+    </div>
+  </div>
+  <p class="note"><b>Build notes:</b> heavier display weight (800) and larger stat sizing carry the youth. Accent appears on title-adjacent elements too, not only the one stat — a deliberate loosening of the discipline that still stops short of flooding.</p>
+</section>
+
+<!-- ============ QUIET ============ -->
+<section class="theme">
+  <div class="theme-head"><h2>Quiet</h2><span class="key">theme.use("quiet")</span></div>
+  <p class="voice"><b>Refined, editorial, premium-minimal. For board-level or polished external decks where understatement signals confidence.</b> Near-monochrome, generous white, one restrained accent. Closer to a luxury annual report than a working deck — the work speaks for itself. Use sparingly; it's the dress-up option, not the daily driver.</p>
+  <div class="swatches">
+    <div class="sw"><div class="chip" style="background:#23211E"></div><code>23211E</code><span>warm black</span></div>
+    <div class="sw"><div class="chip" style="background:#B7B2A8"></div><code>B7B2A8</code><span>stone</span></div>
+    <div class="sw"><div class="chip" style="background:#9A7B4F"></div><code>9A7B4F</code><span>brass</span></div>
+    <div class="sw"><div class="chip" style="background:#FBFBF9"></div><code>FBFBF9</code><span>paper</span></div>
+    <div class="sw"><div class="chip" style="background:#1C1B19"></div><code>1C1B19</code><span>ink</span></div>
+  </div>
+  <div class="faces" style="font-family:Georgia,'Times New Roman',serif">
+    <div class="slide" style="background:#23211E;color:#FBFBF9"><span class="tag" style="font-family:'Segoe UI',sans-serif">title</span>
+      <h3 style="font-size:27px;font-weight:400;letter-spacing:-0.01em">HLDI Total Loss Modeling for Drivable Vehicles</h3>
+      <div class="sub" style="color:#B7B2A8;font-size:13px;font-style:italic">A discovery model on new HLDI signal</div>
+    </div>
+    <div class="slide" style="background:#FBFBF9;color:#1C1B19"><span class="tag" style="color:#aaa;font-family:'Segoe UI',sans-serif">stat</span>
+      <div class="bignum" style="font-size:68px;color:#9A7B4F;text-align:center;font-weight:400">4.4x</div>
+      <div class="sub" style="text-align:center;font-size:14px;font-style:italic">lift over baseline at matched recall</div>
+      <div class="supp" style="text-align:center;margin-left:auto;margin-right:auto;color:#8a857c">A lower-precision model, correctly calibrated to a different decision.</div>
+    </div>
+    <div class="slide" style="background:#FBFBF9;color:#1C1B19"><span class="tag" style="color:#aaa;font-family:'Segoe UI',sans-serif">content</span>
+      <h3 style="font-size:19px;font-weight:400;color:#23211E">Discovery model separates events from non-events</h3>
+      <div class="barsrow">
+        <div class="bar" style="height:38%;background:#B7B2A8"></div>
+        <div class="bar" style="height:62%;background:#B7B2A8"></div>
+        <div class="bar" style="height:100%;background:#9A7B4F"></div>
+      </div>
+      <div class="cap" style="color:#8a857c;font-style:italic">AUC 0.88</div>
+    </div>
+    <div class="slide" style="background:#FBFBF9;color:#1C1B19"><span class="tag" style="color:#aaa;font-family:'Segoe UI',sans-serif">compare</span>
+      <h3 style="font-size:16px;font-weight:400;color:#23211E">Two regimes, two workflows</h3>
+      <div class="cards">
+        <div class="card" style="background:#F2F1ED"><div class="lab" style="color:#23211E;font-weight:400">Nondrive</div><ul><li>~50% prevalence</li><li>~90% precision</li><li>Expedited path</li></ul></div>
+        <div class="card" style="background:#F2F1ED"><div class="accentbar" style="background:#9A7B4F"></div><div class="lab" style="color:#9A7B4F;font-weight:400">Drivable</div><ul><li>~7% prevalence</li><li>Lower precision by design</li><li>Desk assessment</li></ul></div>
+      </div>
+    </div>
+  </div>
+  <p class="note"><b>Build notes:</b> serif headers (Georgia, universally available) are the buildable signature. Lighter weights throughout. The one risk: serif body at small sizes can render thin in LibreOffice — keep body sans, headers serif.</p>
+</section>
+
+</div>
+</body>
+</html>

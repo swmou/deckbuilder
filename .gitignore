@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# generated render artifacts
+*.pdf
+slide-*.jpg
+slide-*.png
+*.tmp.png
+
+# keep committed example output, ignore ad-hoc decks
+/*.pptx
+!examples/hldi_deck.pptx
